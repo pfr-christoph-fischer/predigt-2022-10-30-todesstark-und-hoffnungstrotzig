@@ -10,9 +10,9 @@ series: Trinitatiszeit 2022
 summary: "Eigentlich ist die Lösung ganz einfach: Gottes Wort halten, Liebe üben, demütig sein vor Gott. Nur das Ding mit der Liebe, das müssen wir noch einmal genau bedenken. Denn Liebe ist das Stärkste, was wir dem Dunkel in der Welt entgegenzusetzen haben."
 source: pfarrplaner
 source_id: "319@www.pfarrplaner.de"
-cover: cover.jpg
+cover: todesstark-und-hoffnungstrotzig.jpg
 cover_alt: "Titelbild zur Predigt \"Todesstark und hoffnungstrotzig\"."
-audio: audio.mp3
+audio: todesstark-und-hoffnungstrotzig.mp3
 audio_duration: "15:07"
 legacy_id: 319
 events:
